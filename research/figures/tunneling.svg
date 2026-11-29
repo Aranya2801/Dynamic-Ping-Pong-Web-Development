@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="720" height="400" fill="#fff"/>
+<text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold">Ball passing through a correctly placed paddle</text>
+<line x1="60" x2="550" y1="354" y2="354" stroke="#e5e5e5"/>
+<text x="54" y="358" text-anchor="end" fill="#444">0</text>
+<line x1="60" x2="550" y1="291.2" y2="291.2" stroke="#e5e5e5"/>
+<text x="54" y="295.2" text-anchor="end" fill="#444">20</text>
+<line x1="60" x2="550" y1="228.39999999999998" y2="228.39999999999998" stroke="#e5e5e5"/>
+<text x="54" y="232.39999999999998" text-anchor="end" fill="#444">40</text>
+<line x1="60" x2="550" y1="165.6" y2="165.6" stroke="#e5e5e5"/>
+<text x="54" y="169.6" text-anchor="end" fill="#444">60</text>
+<line x1="60" x2="550" y1="102.79999999999998" y2="102.79999999999998" stroke="#e5e5e5"/>
+<text x="54" y="106.79999999999998" text-anchor="end" fill="#444">80</text>
+<line x1="60" x2="550" y1="40" y2="40" stroke="#e5e5e5"/>
+<text x="54" y="44" text-anchor="end" fill="#444">100</text>
+<line x1="78.84615384615384" x2="78.84615384615384" y1="354" y2="358" stroke="#444"/>
+<text x="78.84615384615384" y="371" text-anchor="middle" fill="#444">500</text>
+<line x1="173.0769230769231" x2="173.0769230769231" y1="354" y2="358" stroke="#444"/>
+<text x="173.0769230769231" y="371" text-anchor="middle" fill="#444">1000</text>
+<line x1="267.30769230769226" x2="267.30769230769226" y1="354" y2="358" stroke="#444"/>
+<text x="267.30769230769226" y="371" text-anchor="middle" fill="#444">1500</text>
+<line x1="361.53846153846155" x2="361.53846153846155" y1="354" y2="358" stroke="#444"/>
+<text x="361.53846153846155" y="371" text-anchor="middle" fill="#444">2000</text>
+<line x1="455.7692307692308" x2="455.7692307692308" y1="354" y2="358" stroke="#444"/>
+<text x="455.7692307692308" y="371" text-anchor="middle" fill="#444">2500</text>
+<line x1="550" x2="550" y1="354" y2="358" stroke="#444"/>
+<text x="550" y="371" text-anchor="middle" fill="#444">3000</text>
+<line x1="60" x2="550" y1="354" y2="354" stroke="#444"/>
+<line x1="60" x2="60" y1="40" y2="354" stroke="#444"/>
+<text x="305" y="392" text-anchor="middle">ball speed (px/s)</text>
+<text transform="translate(16 197) rotate(-90)" text-anchor="middle">% of shots that tunnel</text>
+<path d="M60.0,354.0L135.4,354.0L210.8,286.4L286.2,228.8L361.5,183.7L436.9,162.5L550.0,139.5" fill="none" stroke="#1f77b4" stroke-width="2.2"/>
+<circle cx="60.0" cy="354.0" r="2.8" fill="#1f77b4"/>
+<circle cx="135.4" cy="354.0" r="2.8" fill="#1f77b4"/>
+<circle cx="210.8" cy="286.4" r="2.8" fill="#1f77b4"/>
+<circle cx="286.2" cy="228.8" r="2.8" fill="#1f77b4"/>
+<circle cx="361.5" cy="183.7" r="2.8" fill="#1f77b4"/>
+<circle cx="436.9" cy="162.5" r="2.8" fill="#1f77b4"/>
+<circle cx="550.0" cy="139.5" r="2.8" fill="#1f77b4"/>
+<path d="M60.0,354.0L135.4,354.0L210.8,354.0L286.2,354.0L361.5,329.8L436.9,286.0L550.0,239.2" fill="none" stroke="#ff7f0e" stroke-width="2.2"/>
+<circle cx="60.0" cy="354.0" r="2.8" fill="#ff7f0e"/>
+<circle cx="135.4" cy="354.0" r="2.8" fill="#ff7f0e"/>
+<circle cx="210.8" cy="354.0" r="2.8" fill="#ff7f0e"/>
+<circle cx="286.2" cy="354.0" r="2.8" fill="#ff7f0e"/>
+<circle cx="361.5" cy="329.8" r="2.8" fill="#ff7f0e"/>
+<circle cx="436.9" cy="286.0" r="2.8" fill="#ff7f0e"/>
+<circle cx="550.0" cy="239.2" r="2.8" fill="#ff7f0e"/>
+<path d="M60.0,354.0L135.4,354.0L210.8,354.0L286.2,354.0L361.5,354.0L436.9,354.0L550.0,354.0" fill="none" stroke="#2ca02c" stroke-width="2.2"/>
+<circle cx="60.0" cy="354.0" r="2.8" fill="#2ca02c"/>
+<circle cx="135.4" cy="354.0" r="2.8" fill="#2ca02c"/>
+<circle cx="210.8" cy="354.0" r="2.8" fill="#2ca02c"/>
+<circle cx="286.2" cy="354.0" r="2.8" fill="#2ca02c"/>
+<circle cx="361.5" cy="354.0" r="2.8" fill="#2ca02c"/>
+<circle cx="436.9" cy="354.0" r="2.8" fill="#2ca02c"/>
+<circle cx="550.0" cy="354.0" r="2.8" fill="#2ca02c"/>
+<path d="M60.0,354.0L135.4,354.0L210.8,354.0L286.2,354.0L361.5,354.0L436.9,354.0L550.0,354.0" fill="none" stroke="#d62728" stroke-width="2.2" stroke-dasharray="5 4"/>
+<circle cx="60.0" cy="354.0" r="2.8" fill="#d62728"/>
+<circle cx="135.4" cy="354.0" r="2.8" fill="#d62728"/>
+<circle cx="210.8" cy="354.0" r="2.8" fill="#d62728"/>
+<circle cx="286.2" cy="354.0" r="2.8" fill="#d62728"/>
+<circle cx="361.5" cy="354.0" r="2.8" fill="#d62728"/>
+<circle cx="436.9" cy="354.0" r="2.8" fill="#d62728"/>
+<circle cx="550.0" cy="354.0" r="2.8" fill="#d62728"/>
+<path d="M60.0,354.0L135.4,354.0L210.8,354.0L286.2,354.0L361.5,354.0L436.9,354.0L550.0,354.0" fill="none" stroke="#9467bd" stroke-width="2.2" stroke-dasharray="5 4"/>
+<circle cx="60.0" cy="354.0" r="2.8" fill="#9467bd"/>
+<circle cx="135.4" cy="354.0" r="2.8" fill="#9467bd"/>
+<circle cx="210.8" cy="354.0" r="2.8" fill="#9467bd"/>
+<circle cx="286.2" cy="354.0" r="2.8" fill="#9467bd"/>
+<circle cx="361.5" cy="354.0" r="2.8" fill="#9467bd"/>
+<circle cx="436.9" cy="354.0" r="2.8" fill="#9467bd"/>
+<circle cx="550.0" cy="354.0" r="2.8" fill="#9467bd"/>
+<line x1="564" x2="582" y1="48" y2="48" stroke="#1f77b4" stroke-width="2.5"/>
+<text x="588" y="52">discrete, 30 fps</text>
+<line x1="564" x2="582" y1="64" y2="64" stroke="#ff7f0e" stroke-width="2.5"/>
+<text x="588" y="68">discrete, 60 fps</text>
+<line x1="564" x2="582" y1="80" y2="80" stroke="#2ca02c" stroke-width="2.5"/>
+<text x="588" y="84">discrete, 144 fps</text>
+<line x1="564" x2="582" y1="96" y2="96" stroke="#d62728" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="588" y="100">fixed 120 Hz, 30 fps</text>
+<line x1="564" x2="582" y1="112" y2="112" stroke="#9467bd" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="588" y="116">swept, 30 fps</text>
+</svg>

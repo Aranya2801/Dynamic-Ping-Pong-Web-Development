@@ -1,0 +1,1063 @@
+{
+ "matches": 30,
+ "sessions": 10,
+ "start": 0.35,
+ "table": {
+  "rookie": [
+   {
+    "skill": 0,
+    "pointRate": 0.5108303249097473,
+    "matchRate": 0.6,
+    "absMargin": 3.8,
+    "close": 0.36666666666666664,
+    "endSkill": null
+   },
+   {
+    "skill": 0.1,
+    "pointRate": 0.581151832460733,
+    "matchRate": 0.8333333333333334,
+    "absMargin": 3.9,
+    "close": 0.43333333333333335,
+    "endSkill": null
+   },
+   {
+    "skill": 0.2,
+    "pointRate": 0.5966542750929368,
+    "matchRate": 0.8666666666666667,
+    "absMargin": 4.533333333333333,
+    "close": 0.23333333333333334,
+    "endSkill": null
+   },
+   {
+    "skill": 0.3,
+    "pointRate": 0.6054158607350096,
+    "matchRate": 0.7666666666666667,
+    "absMargin": 5.033333333333333,
+    "close": 0.2,
+    "endSkill": null
+   },
+   {
+    "skill": 0.4,
+    "pointRate": 0.6613226452905812,
+    "matchRate": 0.9333333333333333,
+    "absMargin": 5.633333333333334,
+    "close": 0.16666666666666666,
+    "endSkill": null
+   },
+   {
+    "skill": 0.5,
+    "pointRate": 0.7062634989200864,
+    "matchRate": 0.9666666666666667,
+    "absMargin": 6.566666666666666,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.6,
+    "pointRate": 0.7638888888888888,
+    "matchRate": 1,
+    "absMargin": 7.6,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.7,
+    "pointRate": 0.825,
+    "matchRate": 1,
+    "absMargin": 8.666666666666666,
+    "close": 0.03333333333333333,
+    "endSkill": null
+   },
+   {
+    "skill": 0.8,
+    "pointRate": 0.873015873015873,
+    "matchRate": 1,
+    "absMargin": 9.4,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.9,
+    "pointRate": 0.9090909090909091,
+    "matchRate": 1,
+    "absMargin": 9.9,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 1,
+    "pointRate": 0.9620991253644315,
+    "matchRate": 1,
+    "absMargin": 10.566666666666666,
+    "close": 0,
+    "endSkill": null
+   }
+  ],
+  "amateur": [
+   {
+    "skill": 0,
+    "pointRate": 0.29094827586206895,
+    "matchRate": 0.03333333333333333,
+    "absMargin": 6.6,
+    "close": 0.06666666666666667,
+    "endSkill": null
+   },
+   {
+    "skill": 0.1,
+    "pointRate": 0.3326530612244898,
+    "matchRate": 0.03333333333333333,
+    "absMargin": 5.933333333333334,
+    "close": 0.13333333333333333,
+    "endSkill": null
+   },
+   {
+    "skill": 0.2,
+    "pointRate": 0.37218045112781956,
+    "matchRate": 0.06666666666666667,
+    "absMargin": 4.8,
+    "close": 0.26666666666666666,
+    "endSkill": null
+   },
+   {
+    "skill": 0.3,
+    "pointRate": 0.4032846715328467,
+    "matchRate": 0.06666666666666667,
+    "absMargin": 4.133333333333334,
+    "close": 0.23333333333333334,
+    "endSkill": null
+   },
+   {
+    "skill": 0.4,
+    "pointRate": 0.48405253283302063,
+    "matchRate": 0.3333333333333333,
+    "absMargin": 4.766666666666667,
+    "close": 0.36666666666666664,
+    "endSkill": null
+   },
+   {
+    "skill": 0.5,
+    "pointRate": 0.532871972318339,
+    "matchRate": 0.6666666666666666,
+    "absMargin": 3.7333333333333334,
+    "close": 0.36666666666666664,
+    "endSkill": null
+   },
+   {
+    "skill": 0.6,
+    "pointRate": 0.6266666666666667,
+    "matchRate": 0.9,
+    "absMargin": 5.033333333333333,
+    "close": 0.16666666666666666,
+    "endSkill": null
+   },
+   {
+    "skill": 0.7,
+    "pointRate": 0.6882845188284519,
+    "matchRate": 0.9666666666666667,
+    "absMargin": 6.133333333333334,
+    "close": 0.13333333333333333,
+    "endSkill": null
+   },
+   {
+    "skill": 0.8,
+    "pointRate": 0.7472035794183445,
+    "matchRate": 1,
+    "absMargin": 7.366666666666666,
+    "close": 0.03333333333333333,
+    "endSkill": null
+   },
+   {
+    "skill": 0.9,
+    "pointRate": 0.8108108108108109,
+    "matchRate": 1,
+    "absMargin": 8.433333333333334,
+    "close": 0.03333333333333333,
+    "endSkill": null
+   },
+   {
+    "skill": 1,
+    "pointRate": 0.8943089430894309,
+    "matchRate": 1,
+    "absMargin": 9.7,
+    "close": 0,
+    "endSkill": null
+   }
+  ],
+  "pro": [
+   {
+    "skill": 0,
+    "pointRate": 0.12234042553191489,
+    "matchRate": 0,
+    "absMargin": 9.466666666666667,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.1,
+    "pointRate": 0.17293233082706766,
+    "matchRate": 0,
+    "absMargin": 8.7,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.2,
+    "pointRate": 0.16876574307304787,
+    "matchRate": 0,
+    "absMargin": 8.766666666666667,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.3,
+    "pointRate": 0.2448512585812357,
+    "matchRate": 0,
+    "absMargin": 7.433333333333334,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.4,
+    "pointRate": 0.26174496644295303,
+    "matchRate": 0,
+    "absMargin": 7.1,
+    "close": 0.03333333333333333,
+    "endSkill": null
+   },
+   {
+    "skill": 0.5,
+    "pointRate": 0.255079006772009,
+    "matchRate": 0,
+    "absMargin": 7.233333333333333,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.6,
+    "pointRate": 0.3485714285714286,
+    "matchRate": 0,
+    "absMargin": 5.3,
+    "close": 0.3,
+    "endSkill": null
+   },
+   {
+    "skill": 0.7,
+    "pointRate": 0.4438405797101449,
+    "matchRate": 0.26666666666666666,
+    "absMargin": 4,
+    "close": 0.36666666666666664,
+    "endSkill": null
+   },
+   {
+    "skill": 0.8,
+    "pointRate": 0.48201438848920863,
+    "matchRate": 0.43333333333333335,
+    "absMargin": 4,
+    "close": 0.3,
+    "endSkill": null
+   },
+   {
+    "skill": 0.9,
+    "pointRate": 0.5988593155893536,
+    "matchRate": 0.8333333333333334,
+    "absMargin": 4.8,
+    "close": 0.26666666666666666,
+    "endSkill": null
+   },
+   {
+    "skill": 1,
+    "pointRate": 0.7399103139013453,
+    "matchRate": 1,
+    "absMargin": 7.133333333333334,
+    "close": 0.03333333333333333,
+    "endSkill": null
+   }
+  ],
+  "expert": [
+   {
+    "skill": 0,
+    "pointRate": 0.08587257617728532,
+    "matchRate": 0,
+    "absMargin": 9.966666666666667,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.1,
+    "pointRate": 0.11290322580645161,
+    "matchRate": 0,
+    "absMargin": 9.6,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.2,
+    "pointRate": 0.10810810810810811,
+    "matchRate": 0,
+    "absMargin": 9.666666666666666,
+    "close": 0.03333333333333333,
+    "endSkill": null
+   },
+   {
+    "skill": 0.3,
+    "pointRate": 0.12928759894459102,
+    "matchRate": 0,
+    "absMargin": 9.366666666666667,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.4,
+    "pointRate": 0.12698412698412698,
+    "matchRate": 0,
+    "absMargin": 9.4,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.5,
+    "pointRate": 0.16030534351145037,
+    "matchRate": 0,
+    "absMargin": 8.9,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.6,
+    "pointRate": 0.20481927710843373,
+    "matchRate": 0,
+    "absMargin": 8.166666666666666,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.7,
+    "pointRate": 0.2951167728237792,
+    "matchRate": 0,
+    "absMargin": 6.433333333333334,
+    "close": 0.06666666666666667,
+    "endSkill": null
+   },
+   {
+    "skill": 0.8,
+    "pointRate": 0.33665338645418325,
+    "matchRate": 0,
+    "absMargin": 5.466666666666667,
+    "close": 0.1,
+    "endSkill": null
+   },
+   {
+    "skill": 0.9,
+    "pointRate": 0.3978102189781022,
+    "matchRate": 0.1,
+    "absMargin": 4.333333333333333,
+    "close": 0.3333333333333333,
+    "endSkill": null
+   },
+   {
+    "skill": 1,
+    "pointRate": 0.4915572232645403,
+    "matchRate": 0.3,
+    "absMargin": 2.7666666666666666,
+    "close": 0.5666666666666667,
+    "endSkill": null
+   }
+  ],
+  "legend": [
+   {
+    "skill": 0,
+    "pointRate": 0.006024096385542169,
+    "matchRate": 0,
+    "absMargin": 10.933333333333334,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.1,
+    "pointRate": 0.017857142857142856,
+    "matchRate": 0,
+    "absMargin": 10.8,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.2,
+    "pointRate": 0.02654867256637168,
+    "matchRate": 0,
+    "absMargin": 10.7,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.3,
+    "pointRate": 0.020771513353115726,
+    "matchRate": 0,
+    "absMargin": 10.766666666666667,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.4,
+    "pointRate": 0.017857142857142856,
+    "matchRate": 0,
+    "absMargin": 10.8,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.5,
+    "pointRate": 0.040697674418604654,
+    "matchRate": 0,
+    "absMargin": 10.533333333333333,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.6,
+    "pointRate": 0.054441260744985676,
+    "matchRate": 0,
+    "absMargin": 10.366666666666667,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.7,
+    "pointRate": 0.0625,
+    "matchRate": 0,
+    "absMargin": 10.266666666666667,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.8,
+    "pointRate": 0.09340659340659341,
+    "matchRate": 0,
+    "absMargin": 9.866666666666667,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 0.9,
+    "pointRate": 0.12234042553191489,
+    "matchRate": 0,
+    "absMargin": 9.466666666666667,
+    "close": 0,
+    "endSkill": null
+   },
+   {
+    "skill": 1,
+    "pointRate": 0.10755813953488372,
+    "matchRate": 0,
+    "absMargin": 9,
+    "close": 0,
+    "endSkill": null
+   }
+  ],
+  "adaptive eta=0.02": [
+   {
+    "skill": 0,
+    "pointRate": 0.3081761006289308,
+    "matchRate": 0,
+    "absMargin": 6.1,
+    "close": 0.03333333333333333,
+    "endSkill": 0.1784999999999999
+   },
+   {
+    "skill": 0.1,
+    "pointRate": 0.3359840954274354,
+    "matchRate": 0.03333333333333333,
+    "absMargin": 5.633333333333334,
+    "close": 0.13333333333333333,
+    "endSkill": 0.20249999999999987
+   },
+   {
+    "skill": 0.2,
+    "pointRate": 0.34951456310679613,
+    "matchRate": 0.03333333333333333,
+    "absMargin": 5.3,
+    "close": 0.13333333333333333,
+    "endSkill": 0.22133333333333327
+   },
+   {
+    "skill": 0.3,
+    "pointRate": 0.34637964774951074,
+    "matchRate": 0,
+    "absMargin": 5.233333333333333,
+    "close": 0.13333333333333333,
+    "endSkill": 0.20366666666666658
+   },
+   {
+    "skill": 0.4,
+    "pointRate": 0.43738977072310403,
+    "matchRate": 0.23333333333333334,
+    "absMargin": 3.433333333333333,
+    "close": 0.43333333333333335,
+    "endSkill": 0.28733333333333333
+   },
+   {
+    "skill": 0.5,
+    "pointRate": 0.46286701208981,
+    "matchRate": 0.26666666666666666,
+    "absMargin": 3.2333333333333334,
+    "close": 0.4,
+    "endSkill": 0.3156666666666667
+   },
+   {
+    "skill": 0.6,
+    "pointRate": 0.49328859060402686,
+    "matchRate": 0.43333333333333335,
+    "absMargin": 3,
+    "close": 0.4666666666666667,
+    "endSkill": 0.3418333333333334
+   },
+   {
+    "skill": 0.7,
+    "pointRate": 0.5448154657293497,
+    "matchRate": 0.7,
+    "absMargin": 3.7,
+    "close": 0.4,
+    "endSkill": 0.4054999999999999
+   },
+   {
+    "skill": 0.8,
+    "pointRate": 0.6400778210116731,
+    "matchRate": 0.9666666666666667,
+    "absMargin": 5.133333333333334,
+    "close": 0.23333333333333334,
+    "endSkill": 0.47250000000000003
+   },
+   {
+    "skill": 0.9,
+    "pointRate": 0.7370786516853932,
+    "matchRate": 0.9666666666666667,
+    "absMargin": 7.166666666666667,
+    "close": 0.03333333333333333,
+    "endSkill": 0.5278333333333334
+   },
+   {
+    "skill": 1,
+    "pointRate": 0.8527131782945736,
+    "matchRate": 1,
+    "absMargin": 9.1,
+    "close": 0,
+    "endSkill": 0.5695000000000001
+   }
+  ],
+  "adaptive eta=0.06": [
+   {
+    "skill": 0,
+    "pointRate": 0.32515337423312884,
+    "matchRate": 0,
+    "absMargin": 5.7,
+    "close": 0.1,
+    "endSkill": 0.08133333333333327
+   },
+   {
+    "skill": 0.1,
+    "pointRate": 0.3617021276595745,
+    "matchRate": 0.03333333333333333,
+    "absMargin": 4.9,
+    "close": 0.16666666666666666,
+    "endSkill": 0.14249999999999993
+   },
+   {
+    "skill": 0.2,
+    "pointRate": 0.39377289377289376,
+    "matchRate": 0.1,
+    "absMargin": 4.4,
+    "close": 0.23333333333333334,
+    "endSkill": 0.1636666666666666
+   },
+   {
+    "skill": 0.3,
+    "pointRate": 0.40734265734265734,
+    "matchRate": 0.03333333333333333,
+    "absMargin": 3.6666666666666665,
+    "close": 0.43333333333333335,
+    "endSkill": 0.1945
+   },
+   {
+    "skill": 0.4,
+    "pointRate": 0.4429065743944637,
+    "matchRate": 0.16666666666666666,
+    "absMargin": 3.2666666666666666,
+    "close": 0.43333333333333335,
+    "endSkill": 0.2598333333333333
+   },
+   {
+    "skill": 0.5,
+    "pointRate": 0.47130434782608693,
+    "matchRate": 0.3333333333333333,
+    "absMargin": 3.1,
+    "close": 0.26666666666666666,
+    "endSkill": 0.30550000000000005
+   },
+   {
+    "skill": 0.6,
+    "pointRate": 0.5275080906148867,
+    "matchRate": 0.6333333333333333,
+    "absMargin": 2.7333333333333334,
+    "close": 0.6,
+    "endSkill": 0.3924999999999999
+   },
+   {
+    "skill": 0.7,
+    "pointRate": 0.5686619718309859,
+    "matchRate": 0.8,
+    "absMargin": 3.6,
+    "close": 0.36666666666666664,
+    "endSkill": 0.481
+   },
+   {
+    "skill": 0.8,
+    "pointRate": 0.64453125,
+    "matchRate": 1,
+    "absMargin": 4.933333333333334,
+    "close": 0.26666666666666666,
+    "endSkill": 0.5865000000000001
+   },
+   {
+    "skill": 0.9,
+    "pointRate": 0.7189542483660131,
+    "matchRate": 1,
+    "absMargin": 6.7,
+    "close": 0.03333333333333333,
+    "endSkill": 0.6525000000000001
+   },
+   {
+    "skill": 1,
+    "pointRate": 0.7857142857142857,
+    "matchRate": 1,
+    "absMargin": 8,
+    "close": 0.03333333333333333,
+    "endSkill": 0.7280000000000002
+   }
+  ],
+  "adaptive eta=0.06, no gap term": [
+   {
+    "skill": 0,
+    "pointRate": 0.3008474576271186,
+    "matchRate": 0,
+    "absMargin": 6.266666666666667,
+    "close": 0.03333333333333333,
+    "endSkill": 0.16199999999999992
+   },
+   {
+    "skill": 0.1,
+    "pointRate": 0.3646833013435701,
+    "matchRate": 0.03333333333333333,
+    "absMargin": 4.833333333333333,
+    "close": 0.16666666666666666,
+    "endSkill": 0.20899999999999994
+   },
+   {
+    "skill": 0.2,
+    "pointRate": 0.3733075435203095,
+    "matchRate": 0.13333333333333333,
+    "absMargin": 5.033333333333333,
+    "close": 0.2,
+    "endSkill": 0.21899999999999994
+   },
+   {
+    "skill": 0.3,
+    "pointRate": 0.3886861313868613,
+    "matchRate": 0.03333333333333333,
+    "absMargin": 4.333333333333333,
+    "close": 0.26666666666666666,
+    "endSkill": 0.2279999999999999
+   },
+   {
+    "skill": 0.4,
+    "pointRate": 0.42397137745974955,
+    "matchRate": 0.13333333333333333,
+    "absMargin": 3.7,
+    "close": 0.4,
+    "endSkill": 0.26499999999999996
+   },
+   {
+    "skill": 0.5,
+    "pointRate": 0.45549738219895286,
+    "matchRate": 0.26666666666666666,
+    "absMargin": 3.2333333333333334,
+    "close": 0.26666666666666666,
+    "endSkill": 0.2989999999999999
+   },
+   {
+    "skill": 0.6,
+    "pointRate": 0.5216666666666666,
+    "matchRate": 0.6,
+    "absMargin": 3.066666666666667,
+    "close": 0.5,
+    "endSkill": 0.37599999999999995
+   },
+   {
+    "skill": 0.7,
+    "pointRate": 0.5696649029982364,
+    "matchRate": 0.7666666666666667,
+    "absMargin": 3.7666666666666666,
+    "close": 0.36666666666666664,
+    "endSkill": 0.42900000000000005
+   },
+   {
+    "skill": 0.8,
+    "pointRate": 0.6573705179282868,
+    "matchRate": 0.9666666666666667,
+    "absMargin": 5.4,
+    "close": 0.13333333333333333,
+    "endSkill": 0.5080000000000002
+   },
+   {
+    "skill": 0.9,
+    "pointRate": 0.7205240174672489,
+    "matchRate": 1,
+    "absMargin": 6.733333333333333,
+    "close": 0.03333333333333333,
+    "endSkill": 0.5520000000000002
+   },
+   {
+    "skill": 1,
+    "pointRate": 0.8229426433915212,
+    "matchRate": 1,
+    "absMargin": 8.633333333333333,
+    "close": 0,
+    "endSkill": 0.6090000000000002
+   }
+  ],
+  "adaptive eta=0.15": [
+   {
+    "skill": 0,
+    "pointRate": 0.3805970149253731,
+    "matchRate": 0,
+    "absMargin": 4.266666666666667,
+    "close": 0.23333333333333334,
+    "endSkill": 0.06549999999999999
+   },
+   {
+    "skill": 0.1,
+    "pointRate": 0.39855072463768115,
+    "matchRate": 0.03333333333333333,
+    "absMargin": 3.8666666666666667,
+    "close": 0.26666666666666666,
+    "endSkill": 0.09833333333333333
+   },
+   {
+    "skill": 0.2,
+    "pointRate": 0.4337979094076655,
+    "matchRate": 0.2,
+    "absMargin": 3.466666666666667,
+    "close": 0.36666666666666664,
+    "endSkill": 0.17199999999999996
+   },
+   {
+    "skill": 0.3,
+    "pointRate": 0.43288590604026844,
+    "matchRate": 0.13333333333333333,
+    "absMargin": 3.2,
+    "close": 0.4,
+    "endSkill": 0.16416666666666666
+   },
+   {
+    "skill": 0.4,
+    "pointRate": 0.4630541871921182,
+    "matchRate": 0.3,
+    "absMargin": 2.9,
+    "close": 0.5333333333333333,
+    "endSkill": 0.24399999999999994
+   },
+   {
+    "skill": 0.5,
+    "pointRate": 0.47068676716917923,
+    "matchRate": 0.36666666666666664,
+    "absMargin": 2.8333333333333335,
+    "close": 0.5,
+    "endSkill": 0.2685
+   },
+   {
+    "skill": 0.6,
+    "pointRate": 0.5120772946859904,
+    "matchRate": 0.5666666666666667,
+    "absMargin": 2.6333333333333333,
+    "close": 0.5666666666666667,
+    "endSkill": 0.3949999999999999
+   },
+   {
+    "skill": 0.7,
+    "pointRate": 0.5347334410339257,
+    "matchRate": 0.7333333333333333,
+    "absMargin": 2.7,
+    "close": 0.6666666666666666,
+    "endSkill": 0.48283333333333334
+   },
+   {
+    "skill": 0.8,
+    "pointRate": 0.6,
+    "matchRate": 0.9666666666666667,
+    "absMargin": 3.933333333333333,
+    "close": 0.16666666666666666,
+    "endSkill": 0.6841666666666665
+   },
+   {
+    "skill": 0.9,
+    "pointRate": 0.6403846153846153,
+    "matchRate": 1,
+    "absMargin": 4.866666666666666,
+    "close": 0.13333333333333333,
+    "endSkill": 0.7981666666666664
+   },
+   {
+    "skill": 1,
+    "pointRate": 0.6489151873767258,
+    "matchRate": 0.9666666666666667,
+    "absMargin": 5.033333333333333,
+    "close": 0.03333333333333333,
+    "endSkill": 0.8659999999999998
+   }
+  ],
+  "adaptive eta=0.30": [
+   {
+    "skill": 0,
+    "pointRate": 0.3853211009174312,
+    "matchRate": 0,
+    "absMargin": 4.166666666666667,
+    "close": 0.26666666666666666,
+    "endSkill": 0.04033333333333333
+   },
+   {
+    "skill": 0.1,
+    "pointRate": 0.3747645951035782,
+    "matchRate": 0,
+    "absMargin": 4.433333333333334,
+    "close": 0.2,
+    "endSkill": 0.06533333333333333
+   },
+   {
+    "skill": 0.2,
+    "pointRate": 0.4144620811287478,
+    "matchRate": 0.03333333333333333,
+    "absMargin": 3.3666666666666667,
+    "close": 0.36666666666666664,
+    "endSkill": 0.1018333333333333
+   },
+   {
+    "skill": 0.3,
+    "pointRate": 0.44178628389154706,
+    "matchRate": 0.03333333333333333,
+    "absMargin": 2.566666666666667,
+    "close": 0.7,
+    "endSkill": 0.11533333333333327
+   },
+   {
+    "skill": 0.4,
+    "pointRate": 0.4501557632398754,
+    "matchRate": 0.1,
+    "absMargin": 2.533333333333333,
+    "close": 0.7666666666666667,
+    "endSkill": 0.14866666666666664
+   },
+   {
+    "skill": 0.5,
+    "pointRate": 0.46646341463414637,
+    "matchRate": 0.16666666666666666,
+    "absMargin": 2.2666666666666666,
+    "close": 0.8,
+    "endSkill": 0.2088333333333333
+   },
+   {
+    "skill": 0.6,
+    "pointRate": 0.4896142433234421,
+    "matchRate": 0.36666666666666664,
+    "absMargin": 2.2,
+    "close": 0.8333333333333334,
+    "endSkill": 0.3158333333333335
+   },
+   {
+    "skill": 0.7,
+    "pointRate": 0.5203619909502263,
+    "matchRate": 0.6333333333333333,
+    "absMargin": 2.433333333333333,
+    "close": 0.7,
+    "endSkill": 0.5175000000000002
+   },
+   {
+    "skill": 0.8,
+    "pointRate": 0.5511182108626198,
+    "matchRate": 0.8666666666666667,
+    "absMargin": 2.6666666666666665,
+    "close": 0.6333333333333333,
+    "endSkill": 0.6706666666666664
+   },
+   {
+    "skill": 0.9,
+    "pointRate": 0.576068376068376,
+    "matchRate": 0.9666666666666667,
+    "absMargin": 3.1,
+    "close": 0.4,
+    "endSkill": 0.8034999999999999
+   },
+   {
+    "skill": 1,
+    "pointRate": 0.5919854280510018,
+    "matchRate": 0.8333333333333334,
+    "absMargin": 3.3666666666666667,
+    "close": 0.23333333333333334,
+    "endSkill": 0.8518333333333331
+   }
+  ]
+ },
+ "summary": [
+  {
+   "name": "rookie",
+   "meanAbsMargin": 6.872727272727272,
+   "closeShare": 0.13030303030303034,
+   "worstPointRate": 0.03790087463556846,
+   "skillsInBand": 3
+  },
+  {
+   "name": "amateur",
+   "meanAbsMargin": 6.0575757575757585,
+   "closeShare": 0.16363636363636366,
+   "worstPointRate": 0.10569105691056913,
+   "skillsInBand": 3
+  },
+  {
+   "name": "pro",
+   "meanAbsMargin": 6.721212121212122,
+   "closeShare": 0.11818181818181818,
+   "worstPointRate": 0.12234042553191489,
+   "skillsInBand": 3
+  },
+  {
+   "name": "expert",
+   "meanAbsMargin": 7.642424242424242,
+   "closeShare": 0.1,
+   "worstPointRate": 0.08587257617728532,
+   "skillsInBand": 1
+  },
+  {
+   "name": "legend",
+   "meanAbsMargin": 10.318181818181818,
+   "closeShare": 0,
+   "worstPointRate": 0.006024096385542169,
+   "skillsInBand": 0
+  },
+  {
+   "name": "adaptive eta=0.02",
+   "meanAbsMargin": 5.1848484848484855,
+   "closeShare": 0.21818181818181817,
+   "worstPointRate": 0.1472868217054264,
+   "skillsInBand": 4
+  },
+  {
+   "name": "adaptive eta=0.06",
+   "meanAbsMargin": 4.636363636363637,
+   "closeShare": 0.26666666666666666,
+   "worstPointRate": 0.2142857142857143,
+   "skillsInBand": 5
+  },
+  {
+   "name": "adaptive eta=0.06, no gap term",
+   "meanAbsMargin": 5,
+   "closeShare": 0.21515151515151515,
+   "worstPointRate": 0.17705735660847877,
+   "skillsInBand": 4
+  },
+  {
+   "name": "adaptive eta=0.15",
+   "meanAbsMargin": 3.609090909090909,
+   "closeShare": 0.35151515151515145,
+   "worstPointRate": 0.3510848126232742,
+   "skillsInBand": 7
+  },
+  {
+   "name": "adaptive eta=0.30",
+   "meanAbsMargin": 3.0090909090909093,
+   "closeShare": 0.5363636363636363,
+   "worstPointRate": 0.3747645951035782,
+   "skillsInBand": 9
+  }
+ ],
+ "sessionRes": {
+  "0.02": [
+   0.18330775644594952,
+   0.121306110313991,
+   0.11189399459329802,
+   0.1071710900429589,
+   0.11188262426740475,
+   0.09523701468966037
+  ],
+  "0.06": [
+   0.1581267180922402,
+   0.08728612699025029,
+   0.09021670794493054,
+   0.1020309483024091,
+   0.08909469740316912,
+   0.08533697007873761
+  ],
+  "0.15": [
+   0.10740126250364077,
+   0.07303347159454676,
+   0.0882119218657004,
+   0.08627239545565607,
+   0.07832466736597041,
+   0.07671488169553185
+  ],
+  "0.3": [
+   0.08582885624945154,
+   0.06781036400741577,
+   0.0720987462097776,
+   0.0780702106953499,
+   0.07650092479655524,
+   0.07886756366628705
+  ]
+ },
+ "learning": {
+  "0.02": {
+   "shares": [
+    0.3125,
+    0.5789473684210527,
+    0.5789473684210527,
+    0.35294117647058826,
+    0.5384615384615384,
+    0.26666666666666666,
+    0.55,
+    0.7333333333333333,
+    0.6111111111111112,
+    0.5384615384615384
+   ],
+   "finalSkill": 0.5350000000000001,
+   "points": 191
+  },
+  "0.06": {
+   "shares": [
+    0.3888888888888889,
+    0.5789473684210527,
+    0.5357142857142857,
+    0.35294117647058826,
+    0.6111111111111112,
+    0.5454545454545454,
+    0.3888888888888889,
+    0.7857142857142857,
+    0.55,
+    0.6111111111111112
+   ],
+   "finalSkill": 0.7550000000000001,
+   "points": 192
+  },
+  "0.15": {
+   "shares": [
+    0.35294117647058826,
+    0.5384615384615384,
+    0.4583333333333333,
+    0.5416666666666666,
+    0.45,
+    0.5416666666666666,
+    0.42105263157894735,
+    0.7333333333333333,
+    0.55,
+    0.45454545454545453
+   ],
+   "finalSkill": 0.69,
+   "points": 211
+  }
+ }
+}

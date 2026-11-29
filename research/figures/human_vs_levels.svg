@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="720" height="400" fill="#fff"/>
+<text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold">Simulated player vs each fixed level</text>
+<line x1="60" x2="550" y1="354" y2="354" stroke="#e5e5e5"/>
+<text x="54" y="358" text-anchor="end" fill="#444">0</text>
+<line x1="60" x2="550" y1="291.2" y2="291.2" stroke="#e5e5e5"/>
+<text x="54" y="295.2" text-anchor="end" fill="#444">0.2</text>
+<line x1="60" x2="550" y1="228.39999999999998" y2="228.39999999999998" stroke="#e5e5e5"/>
+<text x="54" y="232.39999999999998" text-anchor="end" fill="#444">0.4</text>
+<line x1="60" x2="550" y1="165.6" y2="165.6" stroke="#e5e5e5"/>
+<text x="54" y="169.6" text-anchor="end" fill="#444">0.6</text>
+<line x1="60" x2="550" y1="102.79999999999998" y2="102.79999999999998" stroke="#e5e5e5"/>
+<text x="54" y="106.79999999999998" text-anchor="end" fill="#444">0.8</text>
+<line x1="60" x2="550" y1="40" y2="40" stroke="#e5e5e5"/>
+<text x="54" y="44" text-anchor="end" fill="#444">1</text>
+<line x1="60" x2="60" y1="354" y2="358" stroke="#444"/>
+<text x="60" y="371" text-anchor="middle" fill="#444">0</text>
+<line x1="158" x2="158" y1="354" y2="358" stroke="#444"/>
+<text x="158" y="371" text-anchor="middle" fill="#444">0.2</text>
+<line x1="256" x2="256" y1="354" y2="358" stroke="#444"/>
+<text x="256" y="371" text-anchor="middle" fill="#444">0.4</text>
+<line x1="354" x2="354" y1="354" y2="358" stroke="#444"/>
+<text x="354" y="371" text-anchor="middle" fill="#444">0.6</text>
+<line x1="452" x2="452" y1="354" y2="358" stroke="#444"/>
+<text x="452" y="371" text-anchor="middle" fill="#444">0.8</text>
+<line x1="550" x2="550" y1="354" y2="358" stroke="#444"/>
+<text x="550" y="371" text-anchor="middle" fill="#444">1</text>
+<line x1="60" x2="550" y1="354" y2="354" stroke="#444"/>
+<line x1="60" x2="60" y1="40" y2="354" stroke="#444"/>
+<text x="305" y="392" text-anchor="middle">simulated player skill</text>
+<text transform="translate(16 197) rotate(-90)" text-anchor="middle">share of points won by player</text>
+<line x1="60" x2="550" y1="197" y2="197" stroke="#999" stroke-dasharray="3 3"/>
+<path d="M60.0,187.9L109.0,170.5L158.0,169.1L207.0,156.4L256.0,139.4L305.0,124.3L354.0,118.6L403.0,103.7L452.0,87.8L501.0,71.5L550.0,61.3" fill="none" stroke="#1f77b4" stroke-width="2.2"/>
+<circle cx="60.0" cy="187.9" r="2.8" fill="#1f77b4"/>
+<circle cx="109.0" cy="170.5" r="2.8" fill="#1f77b4"/>
+<circle cx="158.0" cy="169.1" r="2.8" fill="#1f77b4"/>
+<circle cx="207.0" cy="156.4" r="2.8" fill="#1f77b4"/>
+<circle cx="256.0" cy="139.4" r="2.8" fill="#1f77b4"/>
+<circle cx="305.0" cy="124.3" r="2.8" fill="#1f77b4"/>
+<circle cx="354.0" cy="118.6" r="2.8" fill="#1f77b4"/>
+<circle cx="403.0" cy="103.7" r="2.8" fill="#1f77b4"/>
+<circle cx="452.0" cy="87.8" r="2.8" fill="#1f77b4"/>
+<circle cx="501.0" cy="71.5" r="2.8" fill="#1f77b4"/>
+<circle cx="550.0" cy="61.3" r="2.8" fill="#1f77b4"/>
+<path d="M60.0,254.3L109.0,246.8L158.0,230.8L207.0,228.0L256.0,206.3L305.0,193.4L354.0,175.3L403.0,144.3L452.0,121.8L501.0,94.8L550.0,70.3" fill="none" stroke="#ff7f0e" stroke-width="2.2"/>
+<circle cx="60.0" cy="254.3" r="2.8" fill="#ff7f0e"/>
+<circle cx="109.0" cy="246.8" r="2.8" fill="#ff7f0e"/>
+<circle cx="158.0" cy="230.8" r="2.8" fill="#ff7f0e"/>
+<circle cx="207.0" cy="228.0" r="2.8" fill="#ff7f0e"/>
+<circle cx="256.0" cy="206.3" r="2.8" fill="#ff7f0e"/>
+<circle cx="305.0" cy="193.4" r="2.8" fill="#ff7f0e"/>
+<circle cx="354.0" cy="175.3" r="2.8" fill="#ff7f0e"/>
+<circle cx="403.0" cy="144.3" r="2.8" fill="#ff7f0e"/>
+<circle cx="452.0" cy="121.8" r="2.8" fill="#ff7f0e"/>
+<circle cx="501.0" cy="94.8" r="2.8" fill="#ff7f0e"/>
+<circle cx="550.0" cy="70.3" r="2.8" fill="#ff7f0e"/>
+<path d="M60.0,299.7L109.0,300.7L158.0,299.2L207.0,294.1L256.0,267.1L305.0,258.1L354.0,237.5L403.0,220.0L452.0,195.5L501.0,166.3L550.0,116.3" fill="none" stroke="#2ca02c" stroke-width="2.2"/>
+<circle cx="60.0" cy="299.7" r="2.8" fill="#2ca02c"/>
+<circle cx="109.0" cy="300.7" r="2.8" fill="#2ca02c"/>
+<circle cx="158.0" cy="299.2" r="2.8" fill="#2ca02c"/>
+<circle cx="207.0" cy="294.1" r="2.8" fill="#2ca02c"/>
+<circle cx="256.0" cy="267.1" r="2.8" fill="#2ca02c"/>
+<circle cx="305.0" cy="258.1" r="2.8" fill="#2ca02c"/>
+<circle cx="354.0" cy="237.5" r="2.8" fill="#2ca02c"/>
+<circle cx="403.0" cy="220.0" r="2.8" fill="#2ca02c"/>
+<circle cx="452.0" cy="195.5" r="2.8" fill="#2ca02c"/>
+<circle cx="501.0" cy="166.3" r="2.8" fill="#2ca02c"/>
+<circle cx="550.0" cy="116.3" r="2.8" fill="#2ca02c"/>
+<path d="M60.0,321.4L109.0,329.0L158.0,313.6L207.0,322.5L256.0,309.3L305.0,297.8L354.0,288.5L403.0,269.6L452.0,256.4L501.0,233.4L550.0,199.2" fill="none" stroke="#d62728" stroke-width="2.2"/>
+<circle cx="60.0" cy="321.4" r="2.8" fill="#d62728"/>
+<circle cx="109.0" cy="329.0" r="2.8" fill="#d62728"/>
+<circle cx="158.0" cy="313.6" r="2.8" fill="#d62728"/>
+<circle cx="207.0" cy="322.5" r="2.8" fill="#d62728"/>
+<circle cx="256.0" cy="309.3" r="2.8" fill="#d62728"/>
+<circle cx="305.0" cy="297.8" r="2.8" fill="#d62728"/>
+<circle cx="354.0" cy="288.5" r="2.8" fill="#d62728"/>
+<circle cx="403.0" cy="269.6" r="2.8" fill="#d62728"/>
+<circle cx="452.0" cy="256.4" r="2.8" fill="#d62728"/>
+<circle cx="501.0" cy="233.4" r="2.8" fill="#d62728"/>
+<circle cx="550.0" cy="199.2" r="2.8" fill="#d62728"/>
+<path d="M60.0,347.0L109.0,344.3L158.0,343.0L207.0,341.0L256.0,341.7L305.0,339.7L354.0,332.7L403.0,334.0L452.0,329.0L501.0,319.7L550.0,324.3" fill="none" stroke="#9467bd" stroke-width="2.2"/>
+<circle cx="60.0" cy="347.0" r="2.8" fill="#9467bd"/>
+<circle cx="109.0" cy="344.3" r="2.8" fill="#9467bd"/>
+<circle cx="158.0" cy="343.0" r="2.8" fill="#9467bd"/>
+<circle cx="207.0" cy="341.0" r="2.8" fill="#9467bd"/>
+<circle cx="256.0" cy="341.7" r="2.8" fill="#9467bd"/>
+<circle cx="305.0" cy="339.7" r="2.8" fill="#9467bd"/>
+<circle cx="354.0" cy="332.7" r="2.8" fill="#9467bd"/>
+<circle cx="403.0" cy="334.0" r="2.8" fill="#9467bd"/>
+<circle cx="452.0" cy="329.0" r="2.8" fill="#9467bd"/>
+<circle cx="501.0" cy="319.7" r="2.8" fill="#9467bd"/>
+<circle cx="550.0" cy="324.3" r="2.8" fill="#9467bd"/>
+<line x1="564" x2="582" y1="48" y2="48" stroke="#1f77b4" stroke-width="2.5"/>
+<text x="588" y="52">rookie</text>
+<line x1="564" x2="582" y1="64" y2="64" stroke="#ff7f0e" stroke-width="2.5"/>
+<text x="588" y="68">amateur</text>
+<line x1="564" x2="582" y1="80" y2="80" stroke="#2ca02c" stroke-width="2.5"/>
+<text x="588" y="84">pro</text>
+<line x1="564" x2="582" y1="96" y2="96" stroke="#d62728" stroke-width="2.5"/>
+<text x="588" y="100">expert</text>
+<line x1="564" x2="582" y1="112" y2="112" stroke="#9467bd" stroke-width="2.5"/>
+<text x="588" y="116">legend</text>
+</svg>

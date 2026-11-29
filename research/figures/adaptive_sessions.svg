@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="Helvetica, Arial, sans-serif" font-size="12">
+<rect width="720" height="400" fill="#fff"/>
+<text x="360" y="22" text-anchor="middle" font-size="15" font-weight="bold">Repeat visits: how far from 50/50 each match is</text>
+<line x1="60" x2="550" y1="354" y2="354" stroke="#e5e5e5"/>
+<text x="54" y="358" text-anchor="end" fill="#444">0</text>
+<line x1="60" x2="550" y1="268.3516875423145" y2="268.3516875423145" stroke="#e5e5e5"/>
+<text x="54" y="272.3516875423145" text-anchor="end" fill="#444">0.05</text>
+<line x1="60" x2="550" y1="182.70337508462896" y2="182.70337508462896" stroke="#e5e5e5"/>
+<text x="54" y="186.70337508462896" text-anchor="end" fill="#444">0.1</text>
+<line x1="60" x2="550" y1="97.05506262694348" y2="97.05506262694348" stroke="#e5e5e5"/>
+<text x="54" y="101.05506262694348" text-anchor="end" fill="#444">0.15</text>
+<line x1="60" x2="60" y1="354" y2="358" stroke="#444"/>
+<text x="60" y="371" text-anchor="middle" fill="#444">1</text>
+<line x1="158" x2="158" y1="354" y2="358" stroke="#444"/>
+<text x="158" y="371" text-anchor="middle" fill="#444">2</text>
+<line x1="256" x2="256" y1="354" y2="358" stroke="#444"/>
+<text x="256" y="371" text-anchor="middle" fill="#444">3</text>
+<line x1="354" x2="354" y1="354" y2="358" stroke="#444"/>
+<text x="354" y="371" text-anchor="middle" fill="#444">4</text>
+<line x1="452" x2="452" y1="354" y2="358" stroke="#444"/>
+<text x="452" y="371" text-anchor="middle" fill="#444">5</text>
+<line x1="550" x2="550" y1="354" y2="358" stroke="#444"/>
+<text x="550" y="371" text-anchor="middle" fill="#444">6</text>
+<line x1="60" x2="550" y1="354" y2="354" stroke="#444"/>
+<line x1="60" x2="60" y1="40" y2="354" stroke="#444"/>
+<text x="305" y="392" text-anchor="middle">match number (skill carried over)</text>
+<text transform="translate(16 197) rotate(-90)" text-anchor="middle">mean |player point share - 0.5|</text>
+<path d="M60.0,40.0L158.0,146.2L256.0,162.3L354.0,170.4L452.0,162.3L550.0,190.9" fill="none" stroke="#1f77b4" stroke-width="2.2"/>
+<circle cx="60.0" cy="40.0" r="2.8" fill="#1f77b4"/>
+<circle cx="158.0" cy="146.2" r="2.8" fill="#1f77b4"/>
+<circle cx="256.0" cy="162.3" r="2.8" fill="#1f77b4"/>
+<circle cx="354.0" cy="170.4" r="2.8" fill="#1f77b4"/>
+<circle cx="452.0" cy="162.3" r="2.8" fill="#1f77b4"/>
+<circle cx="550.0" cy="190.9" r="2.8" fill="#1f77b4"/>
+<path d="M60.0,83.1L158.0,204.5L256.0,199.5L354.0,179.2L452.0,201.4L550.0,207.8" fill="none" stroke="#ff7f0e" stroke-width="2.2"/>
+<circle cx="60.0" cy="83.1" r="2.8" fill="#ff7f0e"/>
+<circle cx="158.0" cy="204.5" r="2.8" fill="#ff7f0e"/>
+<circle cx="256.0" cy="199.5" r="2.8" fill="#ff7f0e"/>
+<circle cx="354.0" cy="179.2" r="2.8" fill="#ff7f0e"/>
+<circle cx="452.0" cy="201.4" r="2.8" fill="#ff7f0e"/>
+<circle cx="550.0" cy="207.8" r="2.8" fill="#ff7f0e"/>
+<path d="M60.0,170.0L158.0,228.9L256.0,202.9L354.0,206.2L452.0,219.8L550.0,222.6" fill="none" stroke="#2ca02c" stroke-width="2.2"/>
+<circle cx="60.0" cy="170.0" r="2.8" fill="#2ca02c"/>
+<circle cx="158.0" cy="228.9" r="2.8" fill="#2ca02c"/>
+<circle cx="256.0" cy="202.9" r="2.8" fill="#2ca02c"/>
+<circle cx="354.0" cy="206.2" r="2.8" fill="#2ca02c"/>
+<circle cx="452.0" cy="219.8" r="2.8" fill="#2ca02c"/>
+<circle cx="550.0" cy="222.6" r="2.8" fill="#2ca02c"/>
+<path d="M60.0,207.0L158.0,237.8L256.0,230.5L354.0,220.3L452.0,223.0L550.0,218.9" fill="none" stroke="#d62728" stroke-width="2.2"/>
+<circle cx="60.0" cy="207.0" r="2.8" fill="#d62728"/>
+<circle cx="158.0" cy="237.8" r="2.8" fill="#d62728"/>
+<circle cx="256.0" cy="230.5" r="2.8" fill="#d62728"/>
+<circle cx="354.0" cy="220.3" r="2.8" fill="#d62728"/>
+<circle cx="452.0" cy="223.0" r="2.8" fill="#d62728"/>
+<circle cx="550.0" cy="218.9" r="2.8" fill="#d62728"/>
+<line x1="564" x2="582" y1="48" y2="48" stroke="#1f77b4" stroke-width="2.5"/>
+<text x="588" y="52">eta = 0.02</text>
+<line x1="564" x2="582" y1="64" y2="64" stroke="#ff7f0e" stroke-width="2.5"/>
+<text x="588" y="68">eta = 0.06</text>
+<line x1="564" x2="582" y1="80" y2="80" stroke="#2ca02c" stroke-width="2.5"/>
+<text x="588" y="84">eta = 0.15</text>
+<line x1="564" x2="582" y1="96" y2="96" stroke="#d62728" stroke-width="2.5"/>
+<text x="588" y="100">eta = 0.3</text>
+</svg>
