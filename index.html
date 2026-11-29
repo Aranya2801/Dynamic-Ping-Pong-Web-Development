@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dynamic Ping Pong</title>
+  <meta name="description" content="Ping pong in the browser with spin physics, five AI levels and an opponent that adapts to you.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="app">
+    <div class="stage" id="stage">
+      <canvas id="court" width="960" height="540" aria-label="Game court"></canvas>
+
+      <div class="hud" id="hud" hidden>
+        <span id="hud-left"></span>
+        <span id="hud-mid"></span>
+        <span id="hud-right"></span>
+      </div>
+
+      <!-- main menu -->
+      <section class="screen" id="screen-menu">
+        <h1>Dynamic <span>Ping Pong</span></h1>
+        <p class="tag">spin physics &middot; five bots &middot; one that learns how good you are</p>
+        <p class="rotate">Turn your phone sideways for a bigger court.</p>
+
+        <div class="field">
+          <span class="label">Mode</span>
+          <div class="seg" data-setting="mode">
+            <button data-value="ai">vs Bot</button>
+            <button data-value="pvp">2 Players</button>
+            <button data-value="practice">Practice</button>
+            <button data-value="survival">Survival</button>
+          </div>
+        </div>
+
+        <div class="field" id="field-level">
+          <span class="label">Opponent</span>
+          <div class="seg" data-setting="level">
+            <button data-value="adaptive" title="Adjusts between points so games stay close">Adaptive</button>
+            <button data-value="rookie">Rookie</button>
+            <button data-value="amateur">Amateur</button>
+            <button data-value="pro">Pro</button>
+            <button data-value="expert">Expert</button>
+            <button data-value="legend">Legend</button>
+          </div>
+        </div>
+
+        <div class="menu-actions">
+          <button class="primary" id="btn-play">Play</button>
+          <button id="btn-settings">Settings</button>
+          <button id="btn-history">History</button>
+        </div>
+
+        <p class="keys">Left paddle <kbd>W</kbd> <kbd>S</kbd> &nbsp;|&nbsp; right paddle <kbd>&uarr;</kbd> <kbd>&darr;</kbd>
+          &nbsp;|&nbsp; <kbd>P</kbd> pause &nbsp;|&nbsp; on a phone, drag on your half</p>
+      </section>
+
+      <!-- settings -->
+      <section class="screen" id="screen-settings" hidden>
+        <h2>Settings</h2>
+        <label class="row">Points to win
+          <select data-setting="pointsToWin">
+            <option value="5">5</option><option value="7">7</option>
+            <option value="11">11</option><option value="21">21</option>
+          </select>
+        </label>
+        <label class="row">Power-ups <input type="checkbox" data-setting="powerups"></label>
+        <label class="row">Ball trail <input type="checkbox" data-setting="trail"></label>
+        <label class="row">Screen shake <input type="checkbox" data-setting="shake"></label>
+        <label class="row">Show debug overlay <input type="checkbox" data-setting="debug"></label>
+        <label class="row">Volume <input type="range" min="0" max="100" data-setting="volume"></label>
+        <div class="menu-actions">
+          <button class="primary" data-back>Done</button>
+          <button id="btn-reset" class="ghost">Clear saved data</button>
+        </div>
+      </section>
+
+      <!-- history -->
+      <section class="screen" id="screen-history" hidden>
+        <h2>Recent matches</h2>
+        <div id="history-summary" class="summary"></div>
+        <div class="table-wrap"><table id="history-table"></table></div>
+        <div class="menu-actions"><button class="primary" data-back>Back</button></div>
+      </section>
+
+      <!-- pause -->
+      <section class="screen dim" id="screen-pause" hidden>
+        <h2>Paused</h2>
+        <div class="menu-actions">
+          <button class="primary" id="btn-resume">Resume</button>
+          <button id="btn-restart">Restart</button>
+          <button id="btn-quit">Menu</button>
+        </div>
+      </section>
+
+      <!-- results -->
+      <section class="screen dim" id="screen-over" hidden>
+        <h2 id="over-title">Game over</h2>
+        <div class="summary" id="over-stats"></div>
+        <canvas id="over-chart" width="560" height="150"></canvas>
+        <p class="chart-note" id="over-note"></p>
+        <div class="menu-actions">
+          <button class="primary" id="btn-again">Play again</button>
+          <button id="btn-menu">Menu</button>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <a href="https://github.com/Aranya2801/Dynamic-Ping-Pong-Web-Development">source</a>
+      &middot; made by Aranya Ghosh
+    </footer>
+  </main>
+
+  <script type="module" src="src/game/main.js"></script>
+</body>
+</html>
