@@ -1,345 +1,150 @@
-# 🏓 Dynamic Ping Pong — Advanced Web Development
+# Dynamic Ping Pong
 
-<div align="center">
+Pong in the browser, written in plain JavaScript with no libraries and no build
+step. I added spin, five bot levels, and an **adaptive opponent** that changes its
+skill between points so that games stay close whatever your level.
 
-![Dynamic Ping Pong Banner](https://img.shields.io/badge/Dynamic%20Ping%20Pong-v3.0.0-00f5ff?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48dGV4dCB5PSIuOWVtIiBmb250LXNpemU9IjkwIj7wn5OjPC90ZXh0Pjwvc3ZnPg==)
+The game logic runs without a browser, so I could also play tens of thousands of
+bot-vs-bot matches in Node and measure things: whether the ball goes through
+paddles at low frame rates, whether the difficulty levels are actually in order,
+and how the adaptive bot should be tuned. The write-up is in
+**[research/RESULTS.md](research/RESULTS.md)**.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Web Audio API](https://img.shields.io/badge/Web%20Audio%20API-FF4088?style=for-the-badge&logo=webaudio&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
-[![Canvas API](https://img.shields.io/badge/Canvas%20API-00D4FF?style=for-the-badge)](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
+**Play:** https://aranya2801.github.io/Dynamic-Ping-Pong-Web-Development/
 
-**A physics-powered, AI-driven, particle-rich Ping Pong game built entirely with vanilla web technologies.**  
-Zero dependencies · Zero frameworks · 100% Browser-native
+![menu](docs/menu.png)
 
-[▶ Play Now](#-quick-start) · [📖 Documentation](#-architecture) · [🎮 Features](#-features) · [🤝 Contributing](#-contributing)
+## Running it
 
-</div>
+It's a static site, but it uses ES modules, which browsers won't load from
+`file://`. You need some kind of local server:
 
----
-
-## 📸 Preview
-
-```
-┌─────────────────────────────────────────────────────────────────┐
-│  PLAYER 1         ●──────────────────            AI OPPONENT    │
-│  Score: 5    ╔═══════════════════════════╗    Score: 3          │
-│              ║  ╔═══╗                   ║                       │
-│  Rally: 12   ║  ║ ▌ ║   ·· ·  ··       ║    Hits: 47           │
-│  Speed: 8.4  ║  ╚═══╝     ●            ║    Max Speed: 14.2    │
-│              ║                   ╔═══╗  ║                       │
-│  Power-ups:  ║                   ║ ▌ ║  ║    Live Speed Chart   │
-│  ⚡ 🛡️        ╚═══════════════════╚═══╝══╝    📊                 │
-└─────────────────────────────────────────────────────────────────┘
-```
-
----
-
-## ✨ Features
-
-### 🎮 Six Game Modes
-
-| Mode | Description | Highlights |
-|------|-------------|------------|
-| **VS AI** | Battle adaptive artificial intelligence | 5 difficulty levels, learning behavior |
-| **2 Players** | Local multiplayer on same keyboard | W/S vs ↑/↓ controls |
-| **Survival** | Endless escalating challenge | Speed ramps up every 10 seconds |
-| **Practice** | Train reflexes against a wall | Perfect for beginners |
-| **Tournament** | Best-of-5 sets with full stats | Professional match format |
-| **Chaos Mode** | Random gravity shifts, multi-ball, events | Wild and unpredictable |
-
-### 🤖 Advanced AI System
-- **5 Difficulty Levels**: Rookie → Amateur → Pro → Expert → Legend
-- **Physics-Based Prediction**: AI simulates ball trajectory including Magnus effect curves
-- **Adaptive Behavior**: AI adjusts aggression after consecutive wins/losses
-- **Error Injection**: Lower difficulties have realistic reaction delays and aiming errors
-- **Smart Returns**: Expert+ AI aims for specific paddle positions to control shot angles
-
-### ⚙️ Physics Engine
-- **Ball Spin (Magnus Effect)**: Spinning balls curve through the air
-- **Air Drag Simulation**: Realistic velocity decay
-- **Restitution Control**: Configurable bounciness
-- **Velocity-Based Paddle Hit Angles**: Hit position determines return trajectory
-- **Spin Impartation**: Paddle velocity adds spin to the ball
-- **Trajectory Prediction**: Recursive bounce simulation for AI
-
-### 💥 Power-Up System (8 Types)
-
-| Power-Up | Effect | Duration |
-|----------|--------|----------|
-| ⬛ Big Paddle | Your paddle grows 2× | 5 seconds |
-| ▬ Mini Paddle | Opponent's paddle shrinks | ~3 seconds |
-| ⚡ Speed Boost | Ball speed +50% | ~4 seconds |
-| 🐌 Slow Ball | Ball speed −40% | ~4 seconds |
-| 🔴 Multi Ball | Spawn extra ball | ~6 seconds |
-| 👻 Ghost Ball | Ball becomes invisible briefly | ~3 seconds |
-| 🛡️ Shield | Block one missed shot | ~7 seconds |
-| ❄️ Freeze | Freeze opponent's paddle | 2 seconds |
-
-### 🎨 Visual System
-- **Motion Blur**: Trailing afterimage effect for speed sensation
-- **Particle Engine**: 800-particle pool with spark, orb, star, confetti types
-- **Ball Trail**: Dynamic color trail based on current speed
-- **Screen Shake**: Intensity-scaled impact feedback
-- **Dynamic Glow**: Ball glow color shifts with speed (cyan → red)
-- **Court Lighting**: Ambient glow follows ball position
-- **Dark/Light Theme**: Full CSS variable-driven theming
-
-### 🔊 Procedural Audio (Web Audio API)
-- **Paddle Hit**: Pitch varies with ball speed, distinct edge-hit tone
-- **Wall Bounce**: Deep bass thud
-- **Score Fanfare**: Major/minor scale based on who scored
-- **Power-Up Chimes**: Unique tone per power-up type
-- **High-Speed Whoosh**: White noise burst at max velocity
-- **Win Fanfare**: Full melodic sequence
-
-### 📊 Analytics & Statistics
-- **Live Speed Chart**: Real-time ball velocity visualization (60-frame rolling window)
-- **Radar Performance Chart**: 6-axis post-match analysis (Speed, Accuracy, Rally, Power, Defense, Stamina)
-- **Persistent Leaderboard**: LocalStorage-backed top-50 match history
-- **Global Stats**: Total games, win streak, average rally length, playtime
-- **Match Stats**: Max rally, average rally, total hits, duration, max speed
-
----
-
-## 🚀 Quick Start
-
-### Option 1 — Open Directly
 ```bash
-# Clone the repository
 git clone https://github.com/Aranya2801/Dynamic-Ping-Pong-Web-Development.git
-
-# Open in browser (no server needed!)
 cd Dynamic-Ping-Pong-Web-Development
-open index.html    # macOS
-start index.html   # Windows
-xdg-open index.html  # Linux
+python3 -m http.server 8080      # or: npx serve .
+# open http://localhost:8080
 ```
 
-### Option 2 — Local Dev Server
-```bash
-# Using Python
-python -m http.server 8080
-# Then open http://localhost:8080
-
-# Using Node.js (npx)
-npx serve .
-# Then open http://localhost:3000
-
-# Using VS Code Live Server extension
-# Right-click index.html → Open with Live Server
-```
-
-### Option 3 — GitHub Pages
-Deploy by pushing to `gh-pages` branch or enabling Pages in repository settings.
-
----
-
-## 🎮 Controls
-
-### Player 1 (Left Paddle)
-| Key | Action |
-|-----|--------|
-| `W` | Move Up |
-| `S` | Move Down |
-
-### Player 2 (Right Paddle — 2P Mode)
-| Key | Action |
-|-----|--------|
-| `↑` | Move Up |
-| `↓` | Move Down |
-
-### Game Controls
-| Key | Action |
-|-----|--------|
-| `P` or `ESC` | Pause / Resume |
-| `R` | Restart Current Game |
-
----
-
-## 🏗️ Architecture
-
-```
-Dynamic-Ping-Pong-Web-Development/
-│
-├── index.html                  # Entry point — full game UI structure
-│
-├── src/
-│   ├── css/
-│   │   ├── main.css            # Design system, layout, components
-│   │   ├── animations.css      # All keyframe animations
-│   │   └── hud.css             # HUD-specific styles
-│   │
-│   └── js/
-│       ├── physics.js          # Vec2 math + PhysicsEngine (spin, drag, Magnus)
-│       ├── ai.js               # AIEngine — 5 levels + adaptive behavior
-│       ├── particles.js        # ParticleSystem — pooled 800-particle engine
-│       ├── powerups.js         # PowerUpManager — 8 types + timed effects
-│       ├── renderer.js         # Renderer — canvas draw calls, glow, motion blur
-│       ├── audio.js            # AudioEngine — Web Audio API procedural SFX
-│       ├── charts.js           # SpeedChart + RadarChart — live analytics
-│       ├── storage.js          # StorageManager — localStorage persistence
-│       ├── game.js             # Game — main loop, state machine, all modes
-│       ├── ui.js               # UIManager — screens, modals, leaderboard
-│       └── main.js             # App — bootstrap, splash, system wiring
-│
-├── docs/
-│   ├── PHYSICS.md              # Physics engine documentation
-│   ├── AI_SYSTEM.md            # AI architecture documentation
-│   └── API.md                  # Module API reference
-│
-├── tests/
-│   ├── physics.test.js         # Physics engine unit tests
-│   ├── ai.test.js              # AI behavior tests
-│   └── storage.test.js         # Storage module tests
-│
-├── config/
-│   └── game.config.js          # Default configuration values
-│
-├── LICENSE                     # MIT License
-├── README.md                   # This file
-└── .gitignore                  # Git ignore rules
-```
-
-### Module Dependency Graph
-```
-main.js (App bootstrap)
-    ├── StorageManager   — settings, stats, leaderboard persistence
-    ├── AudioEngine      — Web Audio API procedural sound
-    ├── UIManager        — screen management, modals, bindings
-    └── Game             — core game loop & state machine
-            ├── Renderer        — canvas rendering pipeline
-            ├── ParticleSystem  — GPU-style particle pool
-            ├── PhysicsEngine   — ball physics & collision math
-            ├── AIEngine        — adaptive opponent AI
-            ├── PowerUpManager  — pickup system & timed effects
-            ├── SpeedChart      — live velocity visualization
-            └── RadarChart      — post-match analytics chart
-```
-
----
-
-## 🔬 Technical Deep-Dive
-
-### Physics Engine (`physics.js`)
-
-The ball simulation uses a multi-force model updated every frame:
-
-```
-F_total = F_magnus + F_drag + F_gravity
-
-Magnus:  F = k_magnus × spin × vel_perp
-Drag:    F = -k_drag × speed × vel
-Gravity: F = (0, g)  [disabled by default, enabled in Chaos mode]
-```
-
-**Paddle collision** uses normalized hit position (−1 to +1) to calculate bounce angle up to ±75°:
-```javascript
-bounceAngle = hitPosition × (75° × π/180)
-newVelX = dir × speed × cos(bounceAngle)
-newVelY = speed × sin(bounceAngle)
-```
-
-**AI trajectory prediction** recursively simulates wall bounces to compute where the ball will arrive at the AI's paddle X position.
-
-### AI Architecture (`ai.js`)
-
-Each difficulty level has a full behavioral profile:
-
-| Attribute | Rookie | Amateur | Pro | Expert | Legend |
-|-----------|--------|---------|-----|--------|--------|
-| Reaction Delay (frames) | 25 | 18 | 10 | 4 | 0 |
-| Max Speed | 2.5 | 3.5 | 5.0 | 6.5 | 8.0 |
-| Prediction Accuracy | 20% | 45% | 72% | 90% | 99% |
-| Error Range (px) | ±80 | ±50 | ±28 | ±10 | ±2 |
-| Smart Return | ✗ | ✗ | ✓ | ✓ | ✓ |
-| Power-Up Aware | ✗ | ✗ | ✓ | ✓ | ✓ |
-
-Adaptive behavior tracks consecutive wins/losses and applies an `adaptiveBoost` multiplier to speed and aggression.
-
-### Particle System (`particles.js`)
-
-Uses an **object pool** pattern to avoid GC pressure:
-- Pre-allocates 800 particle objects at startup
-- Acquires from pool on spawn, returns on `life ≤ 0`
-- 5 particle types: `spark`, `orb`, `star`, `confetti`, `dust`
-- Ball trail rendered as a separate gradient-filled polyline
-
----
-
-## 📐 Settings Reference
-
-| Setting | Range | Default | Description |
-|---------|-------|---------|-------------|
-| Ball Speed | 3–12 | 6 | Initial ball speed (px/frame) |
-| Paddle Size | 40–120 | 80 | Paddle height in pixels |
-| Points to Win | 5–21 | 11 | Score needed to win a game |
-| Trail Length | 0–20 | 10 | Number of trail history frames |
-| Volume | 0–100% | 70% | Master audio volume |
-
----
-
-## 🧪 Tests
+Tests and experiments only need Node 18+ (no `npm install`, there are no dependencies):
 
 ```bash
-# Run tests with Node.js (no test runner required)
-node tests/physics.test.js
-node tests/ai.test.js
-node tests/storage.test.js
+npm test                 # unit tests (node:test)
+npm run research:quick   # all experiments, small samples (~30 s)
+npm run research         # full run, regenerates research/figures and research/out
 ```
 
----
+## Controls
 
-## 🤝 Contributing
+| | |
+|---|---|
+| `W` / `S` | left paddle (arrow keys also work in 1-player modes) |
+| `↑` / `↓` | right paddle in 2-player mode |
+| mouse | move over the court to steer your paddle, press a key to switch back |
+| touch | drag on your half of the court (both halves in 2-player mode) |
+| `P` / `Esc` | pause |
+| `R` | restart |
 
-1. **Fork** the repository
-2. Create a feature branch: `git checkout -b feature/amazing-feature`
-3. Commit changes: `git commit -m 'feat: add amazing feature'`
-4. Push to branch: `git push origin feature/amazing-feature`
-5. Open a **Pull Request**
+## Modes
 
-### Code Style
-- Vanilla ES6+ JavaScript — no frameworks, no bundlers
-- Each module is a self-contained class exported via `module.exports`
-- JSDoc comments on all public methods
-- `'use strict'` in all JS files
+- **vs Bot**: Rookie, Amateur, Pro, Expert, Legend, or **Adaptive**. The adaptive
+  bot remembers where it ended up (localStorage), so the next match starts at your level.
+- **2 Players**: same keyboard, or two thumbs on a tablet.
+- **Practice**: a wall on the other side, no score.
+- **Survival**: three lives, and the ball gets faster every 10 seconds.
 
----
+Power-ups (can be turned off in Settings) appear in the middle of the court, and
+whoever hit the ball last gets them: big paddle, shrink the other paddle, slow ball,
+fast ball, multi-ball, shield, freeze.
 
-## 🗺️ Roadmap
+There's a debug overlay in Settings that shows FPS, ball speed and spin, the bot's
+predicted intercept, and the adaptive bot's current skill.
 
-- [ ] **WebSocket Multiplayer** — real-time online 2-player via WebSocket
-- [ ] **Touch Controls** — mobile swipe gestures for tablet play
-- [ ] **Replay System** — record and replay match with full state
-- [ ] **Custom Court Skins** — unlockable visual themes
-- [ ] **WebGL Renderer** — GPU-accelerated rendering with Three.js (optional)
-- [ ] **PWA Support** — installable Progressive Web App with offline mode
-- [ ] **AI Training Mode** — watch the AI play itself at Legend difficulty
-- [ ] **Accessibility Mode** — color-blind palettes, reduced motion
+## How it works
 
----
+```
+src/core/         no DOM, runs in Node too
+  config.js       every tuning constant in one place
+  physics.js      ball/paddle movement, spin, swept collision, intercept prediction
+  ai.js           bot controller, the 5 levels, AdaptiveDifficulty, simulated players
+  match.js        rules, scoring, modes, serve, fixed-step loop
+  powerups.js
+  rng.js          seeded RNG so a match can be replayed exactly
+src/game/         browser only
+  main.js         menus, game loop, wiring
+  renderer.js     canvas drawing (with interpolation between physics steps)
+  particles.js    pooled particles
+  audio.js        Web Audio, all sounds are generated
+  input.js        keyboard, mouse, touch
+  storage.js      settings + match history in localStorage
+  chart.js        the little post-match chart
+research/         the experiments (see RESULTS.md)
+tests/
+```
 
-## 📜 License
+A few decisions that are worth explaining:
 
-This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for full text.
+**Fixed time step.** Physics always runs at 120 steps per second. The browser
+frame loop just runs as many steps as fit in the frame time, then draws
+in between the last two states. Speeds are in px/s, not px/frame, so the game
+plays the same at 30 fps and at 144 fps. Bots also get the same number of
+decisions per second on every machine.
 
----
+**Swept collision.** Instead of asking "is the ball overlapping the paddle?"
+after it moves, the game checks where the ball's path crossed the paddle's face
+during the step. With the overlap check, about 40% of fast shots went through
+the paddle at 30 fps (experiment 1 in RESULTS.md).
 
-## 👤 Author
+**Bots are just numbers.** Every bot is the same controller with 7 parameters:
+reaction delay, speed, aiming error, how much the error grows when it has to read
+the ball further ahead, whether it predicts bounces, whether it accounts for spin,
+and how often it goes for an angled shot. The reaction delay is real: the bot
+sees the ball as it was `reaction` seconds ago. Lower levels don't predict
+wall bounces, which is why a sharp angle beats them.
 
-**Aranya2801**  
-GitHub: [@Aranya2801](https://github.com/Aranya2801)
+**Spin.** Moving the paddle as you hit puts spin on the ball, and spin turns the
+velocity vector a little each step (it doesn't add speed). The ball has a small
+arc drawn on it that rotates so you can see the spin.
 
----
+**Adaptive difficulty.** After every point:
+`skill += eta * (playerWonPoint - 0.5)`, plus a small extra push when the score
+gap reaches 4. `skill` blends every bot parameter between Rookie and Legend. It
+only changes between points, never in the middle of a rally. The step size
+(`eta = 0.15`) was chosen from experiment 3.
 
-<div align="center">
+## Results in short
 
-**Built with 💙 using pure HTML, CSS & JavaScript**
+From [research/RESULTS.md](research/RESULTS.md):
 
-*Zero dependencies · Zero frameworks · Maximum performance*
+- The naive overlap check lets **40% of shots at 1600 px/s tunnel through at
+  30 fps** (22% at 1200). With fixed sub-steps or the swept test it's 0% at every
+  speed I tried.
+- The five levels are strictly ordered on points (ratings 1000 / 1144 / 1298 / 1415 / 1733),
+  but Legend is a big step above Expert.
+- Each fixed level is only a fair match (35-65% of points) for a narrow band of
+  simulated players. Over a whole match, small per-point edges become near-certain wins or losses.
+- Across all simulated skill levels, the adaptive bot (eta 0.15) gives **35% close
+  matches vs 10-16% for the best fixed levels**, and the average final score gap drops
+  from 6-10 points to 3.6. Higher eta gets closer games but makes the bot visibly
+  jump around after each point.
+- Ablation: Legend's "aim for the edge" behaviour is the only reason it ever misses.
+  Without it, it didn't lose a point.
 
-⭐ Star this repo if you found it useful!
+The experiments use simulated players, not real people. The limitations are
+listed at the end of RESULTS.md.
 
-</div>
+![gameplay](docs/gameplay.png)
+
+## Ideas / todo
+
+- [ ] warm-up schedule for the adaptive bot (big steps for a new player's first points, then smaller)
+- [ ] a level between Expert and Legend
+- [ ] online 2-player (WebRTC data channel, the sim is already deterministic)
+- [ ] replays: store seed + inputs, the match can be re-simulated exactly
+- [ ] log real matches (opt-in) to check the simulated-player results
+
+## License
+
+MIT, see [LICENSE](LICENSE).
+
+Aranya Ghosh · [aranyaghosh.org](https://aranyaghosh.org)
