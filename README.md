@@ -1,5 +1,7 @@
 # Dynamic Ping Pong
 
+[![Live demo](https://img.shields.io/badge/live%20demo-play%20now-ff6b35)](https://aranya2801.github.io/Dynamic-Ping-Pong-Web-Development/)
+
 Pong in the browser, written in plain JavaScript with no libraries and no build
 step. I added spin, five bot levels, and an **adaptive opponent** that changes its
 skill between points so that games stay close whatever your level.
@@ -10,9 +12,10 @@ paddles at low frame rates, whether the difficulty levels are actually in order,
 and how the adaptive bot should be tuned. The write-up is in
 **[research/RESULTS.md](research/RESULTS.md)**.
 
-**Play:** https://aranya2801.github.io/Dynamic-Ping-Pong-Web-Development/
+**Live demo:** [aranya2801.github.io/Dynamic-Ping-Pong-Web-Development](https://aranya2801.github.io/Dynamic-Ping-Pong-Web-Development/)
+(runs in the browser, works on phones too)
 
-![menu](docs/menu.png)
+[![menu](docs/menu.png)](https://aranya2801.github.io/Dynamic-Ping-Pong-Web-Development/)
 
 ## Running it
 
